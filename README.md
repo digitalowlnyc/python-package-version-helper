@@ -58,3 +58,7 @@ Use `--limit all` for all versions. Example:
 ```bash
 $ pyversionshelper torch --limit all
 ```
+
+# License
+
+MIT, free to use however you want.
